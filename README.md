@@ -1,81 +1,48 @@
-# 🍽️ Krishna Ruchi Restaurant Website
+# Krishna Ruchi Restaurant Website
 
-A premium, responsive, and interactive Single Page Application (SPA) designed for **Krishna Ruchi Restaurant**. This project showcases modern web design principles featuring Light/Dark mode, an animated shopping cart system, dynamic billing, and a beautiful user experience.
+This is a responsive restaurant website developed using HTML, CSS, and JavaScript as part of my **Future Interns Web Development Internship (Task 3)**.
 
----
+The main objective of this project is to design a simple and attractive website for a local restaurant where customers can explore the menu, view the gallery, read customer reviews, and contact the restaurant easily.
 
-## 📌 Project Overview
+## Live Demo
 
-Krishna Ruchi Restaurant Website is a fully responsive restaurant website developed using **HTML, CSS, and JavaScript**. It provides an engaging user experience with an attractive interface, interactive food menu, shopping cart, customer reviews, contact information, and modern UI components.
+Website: https://boyavamsi31.github.io/FUTURE_FS_03/
 
----
-
-## ✨ Features
-
-### 🎨 User Interface
-
-- Responsive Navigation Bar
-- Hero Section
-- About Restaurant
-- Food Menu
-- Image Gallery
-- Customer Reviews
-- Contact Form
-- Google Maps Integration
-- WhatsApp Contact Button
-- Sticky Navigation
-- Smooth Scrolling
-- Modern Glassmorphism Design
-- Mobile Friendly Layout
+GitHub Repository:
+https://github.com/boyavamsi31/FUTURE_FS_03
 
 ---
 
-### 🌙 Theme Features
+## Features
 
-- Light Mode
-- Dark Mode
-- Smooth Theme Transition
-- Dynamic Theme Toggle
-
----
-
-### 🛒 Shopping Cart
-
-- Add to Cart
-- Remove Items
-- Increase Quantity
-- Decrease Quantity
-- Dynamic Total Price
-- Cart Sidebar
-- Order Summary
-- Checkout Modal
+- Responsive navigation bar
+- Hero section
+- About section
+- Restaurant menu
+- Gallery section
+- Customer reviews
+- Contact form
+- Google Maps integration
+- WhatsApp contact button
+- Dark/Light mode
+- Mobile responsive design
+- Smooth scrolling
 
 ---
 
-### 🔔 Interactive Features
-
-- Toast Notifications
-- Hover Animations
-- Card Animations
-- Smooth Scrolling
-- Dynamic UI Updates
-
----
-
-## 🛠 Technologies Used
+## Technologies Used
 
 - HTML5
 - CSS3
-- JavaScript (ES6)
+- JavaScript
 - Font Awesome
-- Google Maps
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
-```text
-FUTURE_FS_03/
+```
+FUTURE_FS_03
 │── index.html
 │── style.css
 │── script.js
@@ -85,57 +52,43 @@ FUTURE_FS_03/
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
-1. Clone the repository
-
-```bash
-git clone https://github.com/boyavamsi31/FUTURE_FS_03.git
-```
-
+1. Download or clone this repository.
 2. Open the project folder.
+3. Run `index.html` in your browser.
 
-3. Open `index.html` in your browser.
-
-OR
-
-Use **VS Code Live Server**.
+You can also use the Live Server extension in VS Code.
 
 ---
 
-## 📱 Responsive Design
+## What I Learned
 
-Optimized for:
+While building this project, I learned how to:
 
-- Desktop
-- Laptop
-- Tablet
-- Mobile Devices
-
----
-
-## 📸 Website Sections
-
-- Home
-- About
-- Menu
-- Gallery
-- Customer Reviews
-- Contact
-- Google Maps
-- Footer
+- Design a responsive website
+- Use Flexbox and Grid layouts
+- Create a clean user interface
+- Handle basic JavaScript interactions
+- Implement Dark/Light mode
+- Improve the overall user experience
 
 ---
 
-## 🎯 Internship Task
+## Future Improvements
 
-**Future Interns Internship**
+If I continue working on this project, I would like to add:
 
-**Task 3 – Local Business Website**
+- Online table reservation
+- Food ordering system
+- Payment gateway
+- User login
+- Admin dashboard
+- Database connectivity
 
 ---
 
-## 👨‍💻 Developed By
+## Developed By
 
 **Boya Vamsi Krishna**
 
@@ -147,23 +100,8 @@ https://www.linkedin.com/in/boya-vamsi-krishna-390b1131a/
 
 ---
 
-## ⭐ Future Improvements
+## Internship
 
-- Online Table Reservation
-- Food Search
-- Payment Gateway Integration
-- Admin Dashboard
-- Customer Login System
-- Online Food Ordering
-- Firebase Database Integration
-- AI Food Recommendation
+Future Interns – Web Development Internship
 
----
-
-## 📄 License
-
-This project is developed for educational and internship purposes only.
-
----
-
-### ⭐ If you like this project, don't forget to star the repository!
+**Task 3: Local Business Website**
