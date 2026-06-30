@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krishna Ruchi Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div id="toast-container" style="position: fixed; top: 90px; right: 20px; z-index: 3000; display: flex; flex-direction: column; gap: 10px;"></div>
+
+    <nav>
+        <div class="logo">Krishna Ruchi</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <div id="cart-icon-btn" style="position: relative; cursor: pointer; font-size: 1.3rem; margin-right: 15px;">
+                <i class="fa-solid fa-basket-shopping"></i>
+                <span id="cart-count" style="position: absolute; top: -10px; right: -10px; background: #ee5253; color: #fff; border-radius: 50%; padding: 2px 7px; font-size: 0.75rem; font-weight: bold;">0</span>
+            </div>
+            <button id="theme-toggle">🌙</button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome To Krishna Ruchi</h1>
+            <p>Delicious Food • Fresh Ingredients • Best Experience</p>
+            <a href="#menu" class="btn">Explore Menu</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <div class="about-container">
+            <div class="about-text">
+                <p>
+                    Krishna Ruchi Restaurant is one of the finest restaurants
+                    serving authentic Indian, Chinese and Tandoori cuisine.
+                    We believe in quality, hygiene and customer satisfaction.
+                </p>
+                <br>
+                <p>
+                    Our experienced chefs prepare every dish using fresh
+                    ingredients and traditional recipes to provide an
+                    unforgettable dining experience.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu">
+        <h2>Our Special Menu</h2>
+        <p style="text-align: center; margin-bottom: 20px; color: var(--text-muted);">Click "Add to Cart" to build your feast!</p>
+        <div class="menu-container">
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=600" alt="Chicken Biryani">
+                <h3>Chicken Biryani</h3>
+                <p class="price">₹299</p>
+                <button class="add-to-cart-btn" data-item="Chicken Biryani" data-price="299" style="margin-top: 12px; padding: 10px 20px; border: none; background-color: var(--accent-color); color: white; border-radius: 25px; cursor: pointer; font-weight: bold; width: 100%;">Add to Cart</button>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600" alt="Butter Chicken">
+                <h3>Butter Chicken</h3>
+                <p class="price">₹349</p>
+                <button class="add-to-cart-btn" data-item="Butter Chicken" data-price="349" style="margin-top: 12px; padding: 10px 20px; border: none; background-color: var(--accent-color); color: white; border-radius: 25px; cursor: pointer; font-weight: bold; width: 100%;">Add to Cart</button>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600" alt="Paneer Curry">
+                <h3>Paneer Curry</h3>
+                <p class="price">₹249</p>
+                <button class="add-to-cart-btn" data-item="Paneer Curry" data-price="249" style="margin-top: 12px; padding: 10px 20px; border: none; background-color: var(--accent-color); color: white; border-radius: 25px; cursor: pointer; font-weight: bold; width: 100%;">Add to Cart</button>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600" alt="Pizza">
+                <h3>Pizza</h3>
+                <p class="price">₹399</p>
+                <button class="add-to-cart-btn" data-item="Pizza" data-price="399" style="margin-top: 12px; padding: 10px 20px; border: none; background-color: var(--accent-color); color: white; border-radius: 25px; cursor: pointer; font-weight: bold; width: 100%;">Add to Cart</button>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600" alt="Noodles">
+                <h3>Noodles</h3>
+                <p class="price">₹199</p>
+                <button class="add-to-cart-btn" data-item="Noodles" data-price="199" style="margin-top: 12px; padding: 10px 20px; border: none; background-color: var(--accent-color); color: white; border-radius: 25px; cursor: pointer; font-weight: bold; width: 100%;">Add to Cart</button>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600" alt="Special Meal">
+                <h3>Special Meal</h3>
+                <p class="price">₹499</p>
+                <button class="add-to-cart-btn" data-item="Special Meal" data-price="499" style="margin-top: 12px; padding: 10px 20px; border: none; background-color: var(--accent-color); color: white; border-radius: 25px; cursor: pointer; font-weight: bold; width: 100%;">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <div id="cart-modal" class="modal" style="display: none; position: fixed; z-index: 1001; right: 0; top: 0; width: 360px; height: 100%; background: var(--bg-card); box-shadow: -5px 0 25px rgba(0,0,0,0.15); overflow-y: auto; padding: 25px; box-sizing: border-box; border-left: 1px solid var(--border-color);">
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--border-color); padding-bottom: 15px;">
+            <h3 style="margin: 0; font-size: 1.4rem;">Your Basket</h3>
+            <button id="close-cart-btn" style="background: none; border: none; font-size: 1.8rem; cursor: pointer; color: var(--text-muted);">&times;</button>
+        </div>
+        
+        <div id="cart-items" style="margin-top: 20px; min-height: 200px;">
+            <p style="text-align: center; color: var(--text-muted);">Your cart is empty.</p>
+        </div>
+
+        <div id="cart-summary" style="border-top: 2px solid var(--border-color); margin-top: 20px; padding-top: 20px;">
+            <div style="display: flex; justify-content: space-between; font-weight: bold; font-size: 1.2rem; margin-bottom: 20px;">
+                <span>Total Amount:</span>
+                <span id="cart-total">₹0</span>
+            </div>
+            <button id="checkout-btn" style="width: 100%; padding: 14px; background: var(--success); color: white; border: none; border-radius: 30px; font-weight: bold; font-size: 1.1rem; cursor: pointer; box-shadow: 0 4px 15px rgba(46, 204, 113, 0.3);">Place Order & Get Bill</button>
+        </div>
+    </div>
+
+    <div id="order-modal" style="display: none; position: fixed; z-index: 2000; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); backdrop-filter: blur(5px); align-items: center; justify-content: center;">
+        <div class="modal-content" style="background: var(--bg-card); padding: 35px; border-radius: 20px; text-align: center; max-width: 440px; width: 90%; box-shadow: var(--shadow); border: 1px solid var(--border-color);">
+            <i class="fa-solid fa-circle-check" style="font-size: 3.5rem; color: var(--success); margin-bottom: 15px;"></i>
+            <h2>Order Confirmed!</h2>
+            <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 15px;">Your meal from Krishna Ruchi is on its way.</p>
+            
+            <div id="bill-receipt" style="background: var(--bg-primary); border: 1px dashed var(--text-muted); padding: 15px; margin: 20px 0; text-align: left; border-radius: 8px; font-family: monospace;">
+                <h4 style="text-align: center; margin-top: 0; border-bottom: 1px dashed var(--text-muted); padding-bottom: 5px;">KRISHNA RUCHI INVOICE</h4>
+                <div id="bill-items-list" style="margin: 10px 0;"></div>
+                <hr style="border: none; border-top: 1px dashed var(--text-muted); margin: 10px 0;">
+                <div style="display: flex; justify-content: space-between; font-weight: bold;">
+                    <span>GRAND TOTAL:</span>
+                    <span id="bill-grand-total">₹0</span>
+                </div>
+            </div>
+            
+            <button id="close-modal-btn" style="padding: 12px 35px; background: var(--accent-hover); color: white; border: none; border-radius: 25px; cursor: pointer; font-weight: bold; width: 100%;">Awesome!</button>
+        </div>
+    </div>
+
+    <section id="gallery">
+        <h2>Our Gallery</h2>
+        <div class="gallery-container">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600" alt="Restaurant">
+            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=600" alt="Food">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600" alt="Dish">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600" alt="Meal">
+        </div>
+    </section>
+
+    <section id="reviews">
+        <h2>Customer Reviews</h2>
+        <div class="review-container">
+            <div class="review-card">
+                ⭐⭐⭐⭐⭐
+                <p>"Amazing food and excellent service."</p>
+                <h4>- Rahul</h4>
+            </div>
+            <div class="review-card">
+                ⭐⭐⭐⭐⭐
+                <p>"Best Biryani in town. Highly recommended!"</p>
+                <h4>- Priya</h4>
+            </div>
+            <div class="review-card">
+                ⭐⭐⭐⭐⭐
+                <p>"Beautiful ambience and delicious desserts."</p>
+                <h4>- Karthik</h4>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <div style="text-align: center; margin-bottom: 30px; line-height: 1.6;">
+            <p><i class="fa-solid fa-phone" style="color: var(--accent-color); margin-right: 8px;"></i> +91 7569553626</p>
+            <p><i class="fa-solid fa-envelope" style="color: var(--accent-color); margin-right: 8px;"></i> project2k27@gmail.com</p>
+        </div>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+            <p id="success-msg"></p>
+        </form>
+        <br>
+        <iframe src="https://www.google.com/maps?q=tirupati&output=embed" width="100%" height="350" style="border:0;border-radius:15px;" allowfullscreen="" loading="lazy"></iframe>
+    </section>
+
+    <a href="https://wa.me/917569553626" class="whatsapp" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <footer>
+        <p>© 2026 Krishna Ruchi Restaurant | Designed by Boya Vamsi Krishna</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
